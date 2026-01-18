@@ -1,0 +1,6 @@
+@OutboxDesignPattern_HostAddress = http://localhost:5267
+
+GET {{OutboxDesignPattern_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
